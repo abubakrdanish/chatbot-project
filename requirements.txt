@@ -1,0 +1,33 @@
+fastapi
+uvicorn[standard]
+starlette
+pydantic
+python-dotenv
+python-multipart==0.0.20
+itsdangerous==2.2.0
+
+# LLM / chat
+google-generativeai==0.8.5
+openai
+
+# RAG / vector store
+faiss_cpu
+numpy
+sentence_transformers
+torch
+transformers
+
+# Database
+pyodbc
+pymssql
+
+# Security / caching
+redis
+
+# Utils
+Requests
+httpx
+python_dateutil
+pytz
+tzdata
+websockets
